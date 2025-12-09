@@ -1,0 +1,85 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 120vh;
+  background-color: #f9fafa;
+  font-family: Madefor, Helvetica Neue, Helvetica, Arial, メイリオ, meiryo,
+    ヒラギノ角ゴ pro w3, hiragino kaku gothic pro, sans-serif;
+}
+
+.header {
+  padding: 24px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1100px;
+  margin-bottom: 100px;
+  margin-top: -100px;
+}
+
+.Rheader ul {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+.Rheader li {
+  list-style: none;
+  cursor: pointer;
+}
+
+.Rheader a {
+  text-decoration: none;
+  color: black;
+}
+
+.Rheader a:hover {
+  color: rgb(117, 100, 0);
+  transition: 0.3s;
+}
+
+.Lheader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+}
+
+.quirkycircle {
+  border: 20px orange solid;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.name {
+  text-decoration: none;
+  color: black;
+  font-size: 32px;
+}
+
+ {
+}
+
+ {
+}
+
+ {
+}
+
+.splitter {
+  border-bottom: rgba(128, 128, 128, 0.5) solid 1px;
+  margin-top: 150px;
+}
+
+.bottom {
+  padding: 24px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25%;
+}
+
+.bottom p {
+  width: 100px;
+}
